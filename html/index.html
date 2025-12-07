@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basic Website</title>
+  <style>
+    /* --- Simple responsive styling --- */
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5}
+    body{margin:0;color:#111;background:#f7f7fb}
+    header{background:linear-gradient(90deg,#4f46e5,#06b6d4);color:white;padding:18px 20px}
+    .container{max-width:1000px;margin:0 auto;padding:28px}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    nav .brand{font-weight:700}
+    nav .menu{display:flex;gap:12px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none}
+
+    .hero{background:white;border-radius:12px;padding:28px;margin-top:18px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 12px rgba(2,6,23,0.04)}
+
+    form label{display:block;font-size:14px;margin-top:8px}
+    input[type=text],input[type=email],textarea{width:100%;padding:8px;border:1px solid #e6e9ef;border-radius:8px;margin-top:6px}
+    button{padding:10px 14px;border-radius:8px;border:0;background:#4f46e5;color:white;cursor:pointer}
+
+    footer{text-align:center;padding:24px;color:#6b7280}
+
+    /* small screens */
+    @media (max-width:800px){
+      .grid{grid-template-columns:1fr}
+      nav .menu{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">My Website</div>
+        <div class="menu">
+          <a href="">Home</a>
+          <a href="#features">Features</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>  
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Welcome — simple starter website</h1>
+      <p>This template contains a header, a responsive two-column layout, a contact form and tiny JavaScript to handle basic interactions.</p>
+
+      <div class="grid">
+        <div>
+          <div class="card">
+            <h2 id="features">Features</h2>
+            <ul>
+              <li>Responsive layout (desktop & mobile)</li>
+              <li>Simple form with validation</li>
+              <li>Clear structure to customize</li>
+            </ul>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h2>Usage</h2>
+            <p>Save this file as <code>index.html</code> and open it in your browser. Edit content, styles or add pages as needed.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3>Contact us</h3>
+            <form id="contactForm">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required />
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+
+              <button type="submit">Send</button>
+              <div id="formMsg" role="status" style="margin-top:8px"></div>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> My Website — made with Dayr3xx</div>
+  </footer>
+
+  <script>
+    // Basic JS: year, form handling and simple validation
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('contactForm');
+    const msg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if(!name || !email || !message){
+        msg.textContent = 'Please fill all fields.';
+        return;
+      }
+
+      // Simulate sending (in real life you'd POST to a server)
+      msg.textContent = 'Thanks! Your message looks good — (demo only).';
+      form.reset();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+  /* tag name */
+  body{
+  background-color: #ddd;
+        }
+                                     /* ctrl + / = comment */ 
+/* class */
+.card{
+    padding: 10px;
+    background-color: #fff;
+    margin-bottom: 10px; 
+}
+.card p{
+    font-size: 16px;
+}
+
+.html{
+    background: rgba(233, 98, 40, 1);
+    color: white;
+}
+.css{
+    background: rgb(37, 77, 221);
+    color: white;
+}
+
+/* id */
+#header{
+background: #eee;
+padding: 10px;
+}
+#header, .card{
+    margin-bottom: 10px;
+}

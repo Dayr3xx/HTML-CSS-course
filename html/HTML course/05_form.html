@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <h1>form</h1>
+    
+    <form action="">
+        <div>
+    <label for="text">text</label>
+    <input type="text" id="text" value="текст по умолчанию" readonly>
+    </div>
+
+    <div>
+    <label for="text2">email</label>
+    <input type="email" id="text2" placeholder="enter email">
+    </div>
+
+      <div>
+    <label for="text3">password</label>
+    <input type="password" id="text3">
+    </div>
+
+      <div>
+    <label for="text4">number</label>
+    <input type="number" id="text4" min="-5">
+    </div>
+
+      <div>
+    <label for="text5">range</label>
+    <input type="range" id="text5" min="0" max="10" step="1">
+    </div>
+
+      <div>
+    <label for="text6">date</label>
+    <input type="date" id="text6">
+    </div>
+
+      <div>
+    <label for="text3">color</label>
+    <input type="color" id="text3">
+    </div>
+
+    <div>
+        <label for="message">message</label>
+        <br>
+        <textarea name="" id="message" cols="15" rows="5"></textarea>
+    </div>
+
+    <div>
+    <label for="sex">vas pol</label>
+    <select name="" id="sex">
+        <option value="man">man</option>
+        <option value="woman" selected>woman</option>
+        <option value="other">other</option>
+    </select>
+    </div>
+
+         <div>
+    <label >Количество робот</label>
+    <input type="radio" name="work">1
+    <input type="radio" name="work">2
+    <input type="radio" name="work">5
+    <input type="radio" name="work">10+
+    </div>
+    
+         <div>
+    <label >favorite food</label>
+    <input type="checkbox" name="food">potato
+    <input type="checkbox" name="food">apple
+    <input type="checkbox" name="food">pineaple
+    <input type="checkbox" name="food">pizza
+    </div>
+    
+    <!--<input type="submit" value="отправить форму">!-->
+
+    <button type="submit">отправить форму</button>
+
+    </form>
+</body>
+</html>
